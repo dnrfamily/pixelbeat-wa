@@ -1,0 +1,10 @@
+licence.json
+*.zip
+dist/
+build/
+__pycache__/
+node_modules/
+sessions/
+uploads/
+.env
+api/config.php
